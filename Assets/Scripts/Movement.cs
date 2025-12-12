@@ -18,7 +18,7 @@ public class Movement : MonoBehaviour
         horizontal = Input.GetAxisRaw("Horizontal");
         Vector3 move = Vector3.zero;
 
-        if (Input.GetKeyDown(KeyCode.W) == true && isGrounded()) RigidBody.linearVelocity = new Vector2(RigidBody.linearVelocity.x, 10f);
+        if (Input.GetKeyDown(KeyCode.W) == true && isGrounded()) RigidBody.linearVelocity = new Vector2(RigidBody.linearVelocity.x, 6f);
 
         transform.position += move * 2 * Time.deltaTime;
         flip();

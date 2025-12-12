@@ -20,7 +20,5 @@ public class ballon_movement : MonoBehaviour
         {
             direction = 1;
         }
-
-
     }
 }

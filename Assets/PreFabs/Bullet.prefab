@@ -106,6 +106,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   force: 15
+  score: {fileID: 114114703516647747, guid: 9fcb88673a96a46458c810fe224d2349, type: 3}
+  popAudioClip: {fileID: 8300000, guid: 50106a9ccae77034d89773973372f8de, type: 3}
 --- !u!50 &2075122069090395316
 Rigidbody2D:
   serializedVersion: 5
